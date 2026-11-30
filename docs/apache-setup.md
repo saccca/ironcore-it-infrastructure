@@ -31,6 +31,8 @@ A szolgáltatás újraindítása:
 systemctl restart apache2
 ```
 
+![Apache konfigurálása](../screenshots/apache/apache-config.png)
+
 ## 2. Szolgáltatások portjai
 
 | Szolgáltatás | Port |
@@ -49,8 +51,16 @@ A weboldal fájljainak elérési útvonala:
 
 A weboldal kezdőlapját index.html néven helyeztem el a könyvtárban.
 
+![Weboldal feltöltése WinSCP segítségével](../screenshots/apache/website-upload.png)
+
 ## 4. Tesztelés
 
 A webszerver működését böngészőből ellenőriztem.
 
 Először az Apache alapértelmezett oldalának elérhetőségét ellenőriztem, majd a feltöltött vállalati weboldal működését teszteltem.
+
+A weboldal az alábbi címen sikeresen betöltődött:
+
+`http://192.168.40.41:8080/index.html`
+
+![A működő vállalati weboldal](../screenshots/apache/website.png)
