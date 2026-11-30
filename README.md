@@ -3,6 +3,9 @@ Linux-alapú vállalati informatikai infrastruktúra kiépítése, konfigurálá
 
 ## A projekt bemutatása
 Operációs rendszerek tárgy keretében készült a 2024/2025-ös tanév tavaszi félévében.
+
+A GitHubon található dokumentációt utólag készítettem el a projekt során általam rögzített videófelvételek és az eredeti egyetemi dokumentáció alapján.
+
 A feladatunk egy fiktív fitneszvállalat informatikai infrastruktúrájának megtervezése, kiépítése, konfigurálása és tesztelése volt.
 
 ## Saját feladataim
@@ -95,3 +98,4 @@ A rendszer tesztelése során az alábbi funkciók lettek ellenőrizve:
 - Felhasználói jogosultságok
 - Kliensgépek hálózati kapcsolata
 - Távoli szerverelérés
+
