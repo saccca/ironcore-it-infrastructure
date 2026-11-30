@@ -19,7 +19,7 @@ A virtuális gép létrehozásakor az alábbi erőforrásokat állítottam be:
 | Háttértár | 64 GB |
 | Processzor | 2 mag |
 
-![Windows kliens virtuális gépének beállításai](../screenshots/clients/client-vmware-setup.webp)
+![Windows kliens virtuális gépének beállításai](../screenshots/clients/client-vmware-setup.png)
 
 ## 2. Hálózati konfiguráció
 
@@ -32,3 +32,11 @@ A kliensgépek segítségével a vállalat munkatársai elérhették a szerveren
 - Mailcow és SOGo
 - Rocket.Chat
 - Vállalati weboldal
+
+## 4. Felhasználói fiókok és jogosultságok
+
+A Windows kliensgépeken külön rendszergazdai és normál felhasználói fiókokat hoztam létre.
+
+A rendszer indítása után lehetőség volt kiválasztani, hogy melyik felhasználói fiókkal szeretnénk bejelentkezni.
+
+A különálló fiókok célja az adminisztrációs és a mindennapi felhasználói feladatok elkülönítése volt.
