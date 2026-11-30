@@ -99,3 +99,14 @@ A rendszer tesztelése során az alábbi funkciók lettek ellenőrizve:
 - Kliensgépek hálózati kapcsolata
 - Távoli szerverelérés
 
+## Részletes dokumentáció
+
+- [Szerver telepítése](docs/server-setup.md)
+- [Hálózati konfiguráció](docs/network-config.md)
+- [Docker telepítése](docs/docker-setup.md)
+- [Mailcow és SOGo telepítése](docs/mailcow-setup.md)
+- [Rocket.Chat telepítése](docs/rocketchat-setup.md)
+- [Apache webszerver konfigurálása](docs/apache-setup.md)
+- [Felhasználó- és jogosultságkezelés](docs/user-management.md)
+- [Windows kliensgépek konfigurálása](docs/client-setup.md)
+- [A rendszer tesztelése](docs/testing.md)
