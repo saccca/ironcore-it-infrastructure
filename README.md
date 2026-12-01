@@ -24,6 +24,7 @@ A projekt háromfős csapatmunkában készült, amely során a teljes technikai 
 - Levelezőlisták és korlátozott chatszobák létrehozása
 - Távoli szerverelérés beállítása
 - Windows kliensgépek telepítése és konfigurálása
+- Szkriptalapú biztonsági mentés megvalósítása
 - Szolgáltatások tesztelése és hibakeresés
 
 ## Felhasznált technológiák:
@@ -55,6 +56,7 @@ A projekt háromfős csapatmunkában készült, amely során a teljes technikai 
 - Belső névfeloldás (DNS)
 - Felhasználó- és jogosultságkezelés
 - Távoli szerveradminisztráció
+- Szkriptalapú biztonsági mentés
 
 ## Hálózati konfiguráció
 
@@ -85,7 +87,8 @@ A rendszer megvalósítása során az alábbi lépésekben haladtam:
 8. DNS és DHCP beállítása
 9. Felhasználók és jogosultságok kezelése
 10. Kliensgépek konfigurálása
-11. A rendszer működésének tesztelése
+11. Biztonsági mentés beállítása
+12. A rendszer működésének tesztelése
 
 ## Tesztelés
 
@@ -98,6 +101,7 @@ A rendszer tesztelése során az alábbi funkciók lettek ellenőrizve:
 - Felhasználói jogosultságok
 - Kliensgépek hálózati kapcsolata
 - Távoli szerverelérés
+- Szkriptalapú biztonsági mentés.
 
 ## Részletes dokumentáció
 
@@ -109,4 +113,5 @@ A rendszer tesztelése során az alábbi funkciók lettek ellenőrizve:
 - [Apache webszerver konfigurálása](docs/apache-setup.md)
 - [Felhasználó- és jogosultságkezelés](docs/user-management.md)
 - [Windows kliensgépek konfigurálása](docs/client-setup.md)
+- [Biztonsági mentés](docs/backup-setup.md)
 - [A rendszer tesztelése](docs/testing.md)
